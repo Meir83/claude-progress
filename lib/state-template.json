@@ -1,0 +1,22 @@
+{
+  "project_name": "",
+  "initialized_at": "",
+  "last_checkpoint": "",
+  "last_checkpoint_type": "init",
+  "total_session_time_minutes": 0,
+  "current_session_start": null,
+  "sessions_count": 0,
+  "milestones": [],
+  "feature_checklist": [],
+  "git_baseline": {
+    "commit_hash": "",
+    "branch": "",
+    "total_commits_at_init": 0
+  },
+  "statistics": {
+    "total_commits": 0,
+    "total_files_changed": 0,
+    "total_lines_added": 0,
+    "total_lines_removed": 0
+  }
+}

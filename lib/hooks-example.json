@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "pattern": "git commit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[Progress Tracker] Commit detected - run /progress to update changelog'"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs');const p='.claude/progress/state.json';if(fs.existsSync(p)){const s=JSON.parse(fs.readFileSync(p));const last=new Date(s.last_checkpoint);const now=new Date();const mins=(now-last)/60000;if(mins>=25)console.log('[Progress] 25+ min since last update. Run /progress')}\""
+          }
+        ]
+      }
+    ]
+  }
+}
