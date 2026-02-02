@@ -1,5 +1,5 @@
 # Progress Tracker Skill Installer for Windows
-# Run: irm https://raw.githubusercontent.com/YOUR_USERNAME/claude-progress/main/install.ps1 | iex
+# Run: irm https://raw.githubusercontent.com/Meir83/claude-progress/main/install.ps1 | iex
 
 $CLAUDE_DIR = "$env:USERPROFILE\.claude"
 
@@ -11,7 +11,7 @@ Write-Host "Installing Claude Progress Tracker..." -ForegroundColor Cyan
 }
 
 # Download files
-$base = "https://raw.githubusercontent.com/YOUR_USERNAME/claude-progress/main"
+$base = "https://raw.githubusercontent.com/Meir83/claude-progress/main"
 Invoke-WebRequest "$base/skills/project-progress-tracker.md" -OutFile "$CLAUDE_DIR\skills\project-progress-tracker.md"
 Invoke-WebRequest "$base/commands/progress.md" -OutFile "$CLAUDE_DIR\commands\progress.md"
 Invoke-WebRequest "$base/lib/tracker.js" -OutFile "$CLAUDE_DIR\progress\tracker.js"

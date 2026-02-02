@@ -1,6 +1,6 @@
 #!/bin/bash
 # Progress Tracker Skill Installer for Mac/Linux
-# Run: curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-progress/main/install.sh | bash
+# Run: curl -fsSL https://raw.githubusercontent.com/Meir83/claude-progress/main/install.sh | bash
 
 CLAUDE_DIR="$HOME/.claude"
 
@@ -10,7 +10,7 @@ echo "Installing Claude Progress Tracker..."
 mkdir -p "$CLAUDE_DIR/skills" "$CLAUDE_DIR/commands" "$CLAUDE_DIR/progress"
 
 # Download files
-BASE="https://raw.githubusercontent.com/YOUR_USERNAME/claude-progress/main"
+BASE="https://raw.githubusercontent.com/Meir83/claude-progress/main"
 curl -fsSL "$BASE/skills/project-progress-tracker.md" -o "$CLAUDE_DIR/skills/project-progress-tracker.md"
 curl -fsSL "$BASE/commands/progress.md" -o "$CLAUDE_DIR/commands/progress.md"
 curl -fsSL "$BASE/lib/tracker.js" -o "$CLAUDE_DIR/progress/tracker.js"

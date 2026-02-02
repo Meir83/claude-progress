@@ -14,12 +14,12 @@ A Claude Code skill for automatic project progress tracking with changelog gener
 
 ### Windows (PowerShell)
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/claude-progress/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Meir83/claude-progress/main/install.ps1 | iex
 ```
 
 ### Mac/Linux
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-progress/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Meir83/claude-progress/main/install.sh | bash
 ```
 
 ### Manual
